@@ -1,0 +1,90 @@
+/* ----- CONFIGURAÇÃO GERAL ----- */
+body {
+    background-color: #000;
+    color: white;
+    font-family: "Bai Jamjuree", sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* ----- ÁREA PRINCIPAL ----- */
+main {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* ----- FASES (PASSOS) ----- */
+.passo {
+    display: none;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: opacity 0.8s ease;
+    opacity: 0;
+}
+
+.passo.ativo {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* alinha o conteúdo para o topo */
+    align-items: center;
+    opacity: 1;
+    padding: 60px 20px 0 20px; /* move o texto para cima */
+}
+
+/* ----- TEXTO ----- */
+.passo p {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 18px 24px;
+    border-radius: 16px;
+    max-width: 800px;
+    font-size: 1.3rem;
+    line-height: 1.6;
+    margin: 0 auto;
+    text-shadow: 1px 1px 4px #000;
+}
+
+/* ----- BOTÕES ----- */
+button {
+    margin-top: 40px; /* distância do texto para os botões */
+    padding: 14px 26px;
+    font-size: 1rem;
+    background-color: #64A712;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #80c020;
+    transform: scale(1.05);
+}
+
+/* ----- RESPONSIVIDADE ----- */
+@media (max-width: 768px) {
+    .passo.ativo {
+        padding-top: 40px;
+    }
+
+    .passo p {
+        font-size: 1.1rem;
+        padding: 14px 18px;
+    }
+
+    button {
+        margin-top: 28px;
+        padding: 12px 20px;
+        font-size: 0.95rem;
+    }
+}

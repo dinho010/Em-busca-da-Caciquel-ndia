@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;600&display=swap" rel="stylesheet">
+    <title>Em busca de Caciquelândia</title>
+</head>
+<body>
+    <main>
+        <!-- PASSO 0 -->
+        <div class="passo ativo" id="passo-0" style="background-image: url('img/passo0-menino-e-velho.png');">
+            <p>Desde pequeno, um menino curioso sonhava em descobrir mistérios escondidos. Um dia, um velho homem passou por ele e sussurrou: “Existe uma cidade coberta por uma manta invisível, chamada Caciquelândia”. O garoto decide partir em busca dela.</p>
+            <button class="btn-proximo" data-proximo="1">Seguir o caminho da floresta</button>
+            <button class="btn-proximo" data-proximo="2">Ir atrás do velho para saber mais</button>
+        </div>
+
+        <!-- PASSO 1 -->
+        <div class="passo" id="passo-1" style="background-image: url('img/passo1-floresta.png');">
+            <p>Você entra em uma floresta densa e escuta o som distante de uma cachoeira. Entre as árvores, há duas trilhas diferentes.</p>
+            <button class="btn-proximo" data-proximo="3">Seguir pelo som da cachoeira</button>
+            <button class="btn-proximo" data-proximo="4">Explorar a trilha da neblina</button>
+        </div>
+
+        <!-- PASSO 2 -->
+        <div class="passo" id="passo-2" style="background-image: url('img/passo2-velho-fala.png');">
+            <p>Você alcança o velho, que revela: “A cidade invisível se mostra apenas para quem segue o caminho do coração, não o da pressa.” Ele aponta para o norte.</p>
+            <button class="btn-proximo" data-proximo="1">Seguir pelo norte</button>
+            <button class="btn-proximo" data-proximo="5">Ignorar e seguir sozinho</button>
+        </div>
+
+        <!-- PASSO 3 -->
+        <div class="passo" id="passo-3" style="background-image: url('img/passo3-cachoeira.png');">
+            <p>Ao seguir o som da água, você encontra uma cachoeira com inscrições antigas. Elas indicam que a entrada de Caciquelândia está próxima do pôr do sol.</p>
+            <button class="btn-proximo" data-proximo="6">Esperar o pôr do sol</button>
+            <button class="btn-proximo" data-proximo="4">Seguir pela neblina</button>
+        </div>
+
+        <!-- PASSO 4 -->
+        <div class="passo" id="passo-4" style="background-image: url('img/passo4-neblina.png');">
+            <p>Você entra na trilha coberta de neblina. Tudo fica escuro e silencioso. No fim, há duas possibilidades.</p>
+            <button class="btn-proximo" data-proximo="7">Voltar e tentar outro caminho</button>
+            <button class="btn-proximo" data-proximo="8">Seguir adiante, mesmo sem ver nada</button>
+        </div>
+
+        <!-- PASSO 5 -->
+        <div class="passo" id="passo-5" style="background-image: url('img/passo5-caminho-sol.png');">
+            <p>Ignorando o velho, você se perde por horas. O sol começa a se pôr, e você percebe uma luz dourada entre as árvores.</p>
+            <button class="btn-proximo" data-proximo="6">Seguir a luz</button>
+            <button class="btn-proximo" data-proximo="7">Desistir e voltar para o início</button>
+        </div>
+
+        <!-- PASSO 6 -->
+        <div class="passo" id="passo-6" style="background-image: url('img/passo6-porta-invisivel.png');">
+            <p>Ao pôr do sol, um brilho dourado revela um portal invisível entre as pedras da cachoeira. É a entrada de Caciquelândia!</p>
+            <button class="btn-proximo" data-proximo="9">Entrar na cidade</button>
+            <button class="btn-proximo" data-proximo="7">Voltar e pensar melhor</button>
+        </div>
+
+        <!-- PASSO 7 -->
+        <div class="passo" id="passo-7" style="background-image: url('img/passo7-voltar-inicio.png');">
+            <p>Você sente que não está pronto para essa jornada. O caminho o leva de volta ao ponto de partida.</p>
+            <button class="btn-proximo" data-proximo="0">Voltar ao começo</button>
+            <button class="btn-proximo" data-proximo="1">Tentar novamente pela floresta</button>
+        </div>
+
+        <!-- PASSO 8 -->
+        <div class="passo" id="passo-8" style="background-image: url('img/passo8-queda.png');">
+            <p>Você segue pela escuridão e cai em uma fenda. Quando acorda, está novamente no início da jornada.</p>
+            <button class="btn-proximo" data-proximo="0">Voltar ao começo</button>
+            <button class="btn-proximo" data-proximo="2">Ir atrás do velho novamente</button>
+        </div>
+
+        <!-- PASSO 9 (FINAL) -->
+        <div class="passo" id="passo-9" style="background-image: url('img/passo9-cidade-final.png');">
+            <p>Dentro de Caciquelândia, o garoto encontra o velho homem novamente. Ele sorri e diz: “Você seguiu o caminho do coração. A cidade sempre esteve aqui, esperando por você.”</p>
+            <button class="btn-proximo" data-proximo="0">Voltar ao início</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
